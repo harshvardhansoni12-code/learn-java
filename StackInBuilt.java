@@ -11,11 +11,11 @@ public class StackInBuilt {
         System.out.println(stack.peek());
         stack.empty();
         System.out.println(stack.peek());
-    if (stack.search(3) !=-1){
-        System.out.println("Element found");
-    }else{
-        System.out.println("Element not found");
-    }
+    // if (stack.search(3) !=-1){
+    //     System.out.println("Element found");
+    // }else{
+    //     System.out.println("Element not found");
+    // }
         stack.pop();
         System.out.println(stack);
         stack.pop();

@@ -13,7 +13,6 @@ public class MultiDimArray {
 
         // input in 2d array
 
-
         int[][] arr = new int[3][2];
          System.out.println(arr.length); // 3 rows (number of rows)
         Scanner sc = new Scanner(System.in);
@@ -23,6 +22,7 @@ public class MultiDimArray {
                 arr[i][j] = sc.nextInt();
             }
         }
+        // 
         System.out.println(Arrays.deepToString(arr));
     }
 }
