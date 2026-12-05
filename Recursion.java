@@ -1,10 +1,17 @@
-import java.util.Arrays;
+// import java.util.Arrays;
 
 public class Recursion{
     public static void main(String[] args){
-        int[] arr ={1,2,3,4,5};
-        int arr1[] = new int[3]; 
-        System.arraycopy(arr, 0, arr1, 0, 3);
-        System.out.println(Arrays.toString(arr));
+        System.out.println(f(13));
+    
+}
+static int f(int n){
+       if (n==0){
+     return 0;
+    }else if(n==1){
+     return 1;
+    }else{
+     return f(n-1) + f(n-2);
+    }
     }
 }
