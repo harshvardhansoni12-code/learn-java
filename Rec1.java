@@ -9,7 +9,5 @@ public class Rec1{
         }
         System.out.println(n);
         printN(n-1);
-        
-
     }
 }
