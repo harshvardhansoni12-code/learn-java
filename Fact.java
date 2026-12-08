@@ -6,10 +6,10 @@ public class Fact {
     }
     // factorial problem in Recursion
     static int fact(int n){
-        if(n==1){
+        
+        if(n==0){
             return 1;
         }
-
-        return n*fact(n-1);
+        return n * fact(n-1); // recursive call 
     }
 }
