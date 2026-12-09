@@ -20,3 +20,5 @@ public class SumDigitRec {
         return n%10 + sumDigit(n/10); // recursive call
     }
 }
+
+// 27:10 done till here (Kunal recursion video)
