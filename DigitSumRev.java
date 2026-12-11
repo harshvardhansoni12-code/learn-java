@@ -13,6 +13,8 @@ class DigitSumRev {
         if (digit == 0) {
             return 0;
         }
-        return digit % 10 + Sum(digit / 10);
+        return 0;
+
     }
+
 }
