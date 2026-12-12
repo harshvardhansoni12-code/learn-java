@@ -1,6 +1,6 @@
 public class BinarySearch {
     public static void main(String[] args){
-        int[] nums = {-1, 0, 3, 5, 9, 12};
+        int[] nums = {-1, 0, 3, 5, 9, 12};// binary search always applied on sorted array
         int a = binarySearch(nums, 9);
         System.out.println(a);
     }
@@ -15,11 +15,9 @@ public class BinarySearch {
             if(nums[mid] ==  target){
                 return mid;
             }
-
             else if(nums[mid] < target){
                 low=mid+1;
             }
-
             else{
                 high = mid-1;
             }
@@ -28,5 +26,4 @@ public class BinarySearch {
 
         return -1;
     }
-    
     }
