@@ -1,0 +1,6 @@
+/**
+ * str
+ */
+public class str {
+
+}
