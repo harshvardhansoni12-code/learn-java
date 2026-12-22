@@ -14,7 +14,7 @@ public class fruits {
                set.add(Fruits[j]);
 
                if(set.size()<=2){
-                maxLen= Math.max(j-i+1,);
+                maxLen= Math.max(j-i+1,maxLen);
                }else{
                 break;
                }
