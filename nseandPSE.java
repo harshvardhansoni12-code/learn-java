@@ -6,47 +6,43 @@ public class nseandPSE {
        int n=s.length;
        int[] nse=new int[n];
        int[] pse=new int[n];
-       Stack<Integer> stk=new Stack<>();
+       Stack<int[]> stk=new Stack<>();
        int i=n-1;
        int j=0;
 
        int maxArea=0;
-       while(i>=0){//next smaller element
-        while(!stk.empty() && stk.peek()>=s[i]){
-          stk.pop();   
-        }
+    //    while(i>=0){//next smaller element
+    //     while(!stk.empty() && stk.peek()[0]>=s[i]){
+    //       stk.pop();   
+    //     }
 
-        if(stk.empty()){
-            nse[i]=n;
-        }else{
-            nse[i]=stk.peek();
-        }
+    //     if(stk.empty()){
+    //         nse[i]=n;
+    //     }else{
+    //         nse[i]=stk.peek()[1];
+    //     }
 
-        stk.push(s[i]);
-        i--;
-       }
+    //     stk.push(new int[]{s[i],i});
+    //     i--;
+    //    }
 
-       System.out.println( Arrays.toString(nse));
+    //    System.out.println( Arrays.toString(nse));
 
        while(j<n){//previous smaller element
-         while(!stk.empty() && stk.peek()>=s[j]){
+         while(!stk.empty() && stk.peek()[0]>=s[j]){
           stk.pop();   
         }
 
         if(stk.empty()){
             pse[j]=-1;
         }else{
-            pse[j]=stk.peek();
+            pse[j]=stk.peek()[1];
         }
-        stk.push(s[j]);
+        stk.push(new int[]{s[j],j});
         j++;
        }
-
        System.out.println( Arrays.toString(pse));
-
-
        for(int k=0; k<s.length; k++){
-
         maxArea = Math.max(maxArea ,s[k]*(nse[k]-pse[k]-1));
        }
 
